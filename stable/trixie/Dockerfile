@@ -61,21 +61,21 @@ WORKDIR /root
 RUN set -eux; \
     case "$(dpkg --print-architecture)" in \
         amd64) \
-            DART_SHA256=0cd47a07ebb8dc45d97ad8451448c08db545441005b4592773441e58640acd61; \
+            DART_SHA256=648ebde962aab334099dcb5f9bbbce7c58e7b89a343ae8b28290c9723bfabe02; \
             SDK_ARCH="x64";; \
         armhf) \
-            DART_SHA256=c73143e0248e680fce15af97da8e51ad9aa05e49017b2ab1e7dcfa6106b6cc85; \
+            DART_SHA256=9c210f053e33fc0e73a78b8821dd22cd1634efd30c7b0158856237c95773b29a; \
             SDK_ARCH="arm";; \
         arm64) \
-            DART_SHA256=f650677bdd7686bf8bc56932b57e21983a570f327a3c089a24a3e8a62b22eb53; \
+            DART_SHA256=d461797668f5445d28ef31f2d500ad851498ddef75a180cb3deca5e7a2df6e9a; \
             SDK_ARCH="arm64";; \
         riscv64) \
-            DART_SHA256=2363bc05eab54bb808f09750207b4849d239d0041b8c745b5a5204a6135c53b1; \
+            DART_SHA256=49d21d2587908faf4c0fcc1a2f779a6259907c0fd2f46b914d9385703894e374; \
             SDK_ARCH="riscv64";; \
     esac; \
     SDK="dartsdk-linux-${SDK_ARCH}-release.zip"; \
     BASEURL="https://storage.googleapis.com/dart-archive/channels"; \
-    URL="$BASEURL/stable/release/3.14.2/sdk/$SDK"; \
+    URL="$BASEURL/stable/release/3.14.3/sdk/$SDK"; \
     echo "SDK: $URL" >> dart_setup.log ; \
     curl -fLO "$URL"; \
     echo "$DART_SHA256 *$SDK" \
