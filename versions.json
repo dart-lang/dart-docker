@@ -1,11 +1,11 @@
 {
     "stable": {
-        "version": "3.14.3",
+        "version": "3.14.4",
         "sha256": {
-            "x64": "648ebde962aab334099dcb5f9bbbce7c58e7b89a343ae8b28290c9723bfabe02",
-            "arm": "9c210f053e33fc0e73a78b8821dd22cd1634efd30c7b0158856237c95773b29a",
-            "arm64": "d461797668f5445d28ef31f2d500ad851498ddef75a180cb3deca5e7a2df6e9a",
-            "riscv64": "49d21d2587908faf4c0fcc1a2f779a6259907c0fd2f46b914d9385703894e374"
+            "x64": "182f6749b1e8c5e3dd7befbed531e0ef99b63f6880b4caba99f6719b503d5070",
+            "arm": "ccdb79e8c7dbee7abbed2b89c273b4a31404e25e815be7a32a452a754d8053fe",
+            "arm64": "be4cb7cfdcd6902e470ce964ade174194a6f5bbdff6eab4fc3fe163343088e40",
+            "riscv64": "340394de5a93ada2d84f06e1e2d6f5f9eb43e0fa3a60e2958124be75281f8231"
         }
     },
     "beta": {
