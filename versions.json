@@ -9,12 +9,12 @@
         }
     },
     "beta": {
-        "version": "3.15.0-235.1.beta",
+        "version": "3.15.0-235.2.beta",
         "sha256": {
-            "x64": "f94a3570d44ff715772a132f50b602d5250c890e7f5b601b5ad2f8c7e8577c22",
-            "arm": "8526f83d863a7fe68603344faf87542fac00f07db24e5d13dc6c748b712987f0",
-            "arm64": "c9ddbd2c49cc1793a74e59bd76952ce4f9d1e1fbabd862b1df2684f421e50846",
-            "riscv64": "b41cdde7d56a0511d0a0109e3c014b7946222614a7232c665f1d5adba734df13"
+            "x64": "d3bf1274ce15c95b141d7bf9f7f94c07805b666a86807f14bf1eae13d55836f2",
+            "arm": "bc9dd275f804468d6b99fcab8bb5fb8d5df8e11bf3ea705f57cd6dc57566c1f9",
+            "arm64": "705deb1aef645ad49d3811d08964fd81c21aa4d2882e97e032e4368b89ce794c",
+            "riscv64": "4a6a9e88e204d0f3101e074a82d726923e77e0ded85210af4dd03b33fa4c0d1b"
         }
     }
 }
